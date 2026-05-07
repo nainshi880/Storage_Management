@@ -1,6 +1,6 @@
 # Storage Management Platform
 
-![Hero Banner](./public/hero.png)
+![Hero Banner](./public/readme/hero.png)
 
 A file storage and sharing web app built with Next.js 15, TypeScript, Tailwind CSS, and Appwrite.
 
